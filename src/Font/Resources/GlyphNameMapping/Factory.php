@@ -23,9 +23,7 @@ class Factory
      */
     public function getAGLFMapping(): array
     {
-        if (null === $this->aGLFMappingCache) {
-            $this->aGLFMappingCache = $this->generateAGLFMapping();
-        }
+        $this->aGLFMappingCache ??= $this->generateAGLFMapping();
 
         return $this->aGLFMappingCache;
     }
@@ -40,9 +38,7 @@ class Factory
      */
     public function getMacintoshMapping(): array
     {
-        if (null === $this->macintoshMappingCache) {
-            $this->macintoshMappingCache = $this->generateMacintoshMapping();
-        }
+        $this->macintoshMappingCache ??= $this->generateMacintoshMapping();
 
         return $this->macintoshMappingCache;
     }
