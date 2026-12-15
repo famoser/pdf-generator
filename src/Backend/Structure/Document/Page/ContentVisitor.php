@@ -69,7 +69,7 @@ class ContentVisitor
                 $needsNewline = $lineIndex > 0 && 0 === $segmentIndex;
                 $needsOffset = 0 === $lineIndex && 0 === $segmentIndex;
                 if ($needsNewline) {
-                    $appliedTextState = $this->lastAppliedState?->getTextState();
+                    $appliedTextState = $this->lastAppliedState->getTextState();
                     $targetTextState = $segment->getTextState();
 
                     $offsetShift = $line->getOffset() - $currentOffset;
